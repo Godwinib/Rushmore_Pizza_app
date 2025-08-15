@@ -54,5 +54,13 @@
         "quantity": 16,
         "total_price": 4.704,
         "discount_applied": true
+    },
+    {
+        "order_datetime": "2025-08-15-13:52:14",
+        "pizza_type": "Cheese",
+        "order_type": "Slice",
+        "quantity": 3,
+        "total_price": 1.395,
+        "discount_applied": true
     }
 ]

@@ -3,6 +3,32 @@ from datetime import datetime
 import os
 import random
 
+def display_banner():
+    print(r"""
+        _..._
+     .-'_..._''.           _     _     _ _      
+   .' .'      '.\         | |   (_)   | | |     
+  / .'                       \  /   __| | |__   
+ . '                         / /   / _` | '_ \  
+ | |                        / /   | (_| | | | | 
+ | |                       /_/     \__,_|_| |_| 
+ . '                                             
+  \ '.                   🍕  RUSHMORE PIZZERIA  🍕
+   '. '.______                 Fresh & Hot!
+     '.______ '.  
+             )  ) 
+            /  /   
+           /  /     
+          /  /       
+         (  (        
+          \  \       
+           \  \      
+            '--'     
+
+    ================================================
+    """)
+
+
 # Expanded pizza data with new menu items
 pizza_data = {
     "1": {"name": "Classic", "price": 3.4},
@@ -150,8 +176,9 @@ def pizza_selection_order(pizza_type):
         print("We do not have this Pizza Flavour for now.")
     # main pizza order system
 def main_system():
-    print("\n\n================ Welcome to RushMore Pizzeria ================")
+    display_banner()
     print(f"*** Today's Pizza of the Day: {pizza_of_the_day_name}! Get 25% Off! ***\n")
+    ...
     while True:
         print("------------------ MENU ------------------")
         # display menu
