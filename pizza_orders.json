@@ -1,0 +1,58 @@
+[
+    {
+        "order_datetime": "2025-06-20-11:43:46",
+        "pizza_type": "Classic",
+        "order_type": "Box",
+        "quantity": 5,
+        "total_price": 15.3,
+        "discount_applied": true
+    },
+    {
+        "order_datetime": "2025-06-21-09:56:25",
+        "pizza_type": "Hawaiian",
+        "order_type": "Slice",
+        "quantity": 8,
+        "total_price": 4.928,
+        "discount_applied": true
+    },
+    {
+        "order_datetime": "2025-06-21-09:57:32",
+        "pizza_type": "Greek",
+        "order_type": "Box",
+        "quantity": 6,
+        "total_price": 43.2,
+        "discount_applied": true
+    },
+    {
+        "order_datetime": "2025-06-21-09:58:46",
+        "pizza_type": "Hawaiian",
+        "order_type": "Slice",
+        "quantity": 16,
+        "total_price": 9.856,
+        "discount_applied": true
+    },
+    {
+        "order_datetime": "2025-06-21-09:59:13",
+        "pizza_type": "Vegetable",
+        "order_type": "Box",
+        "quantity": 20,
+        "total_price": 64.0,
+        "discount_applied": true
+    },
+    {
+        "order_datetime": "2025-06-28-17:26:48",
+        "pizza_type": "Deluxe",
+        "order_type": "Slice",
+        "quantity": 16,
+        "total_price": 8.4,
+        "discount_applied": true
+    },
+    {
+        "order_datetime": "2025-06-28-19:05:46",
+        "pizza_type": "Classic",
+        "order_type": "Slice",
+        "quantity": 16,
+        "total_price": 4.704,
+        "discount_applied": true
+    }
+]
